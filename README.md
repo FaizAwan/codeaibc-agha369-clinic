@@ -1,2 +1,5 @@
-# codeaibc-agha369-clinic
-clinic by Muhammad Masna
+# clinic
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/clinic/
